@@ -45,7 +45,7 @@ python3 main.py
 
 ## Waves
 
-There are five waves. The last wave has 100 cursed spirits and Kurourushi.
+There are five waves. The last wave has 100 cursed spirits and Kurourushi as the final boss.
 
 ## Made by
 
